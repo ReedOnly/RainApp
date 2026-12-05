@@ -1,0 +1,15 @@
+{
+  "@context": "https://frost.met.no/schema",
+  "@type": "ErrorResponse",
+  "apiVersion": "v0",
+  "license": "https://creativecommons.org/licenses/by/3.0/no/",
+  "createdAt": "2022-01-04T08:00:00Z",
+  "queryTime": 0.01,
+  "currentLink": "https://frost.met.no/observations/v0.jsonld?sources=SN0&elements=sum%28precipitation_amount%20P1D%29",
+  "error": {
+    "code": 412,
+    "message": "No time series found that match your query.",
+    "reason": "No available time series was found for the query.",
+    "help": ""
+  }
+}

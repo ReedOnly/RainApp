@@ -14,7 +14,9 @@ python rainapp.py
 The stations are listed in `STATIONS` in `rainapp.py`. `rainApp.ipynb` uses the
 same module if you prefer Jupyter.
 
-Run the tests with `python -m pytest`.
+Run the tests with `pip install -r requirements-dev.txt` and `pytest`. They use saved
+Frost responses in `tests/fixtures/`, so they need no client ID or network. GitHub
+Actions runs them on every push to `master` and on pull requests.
 
 ## Development plan:
 - Implement webserver to run in the Browser

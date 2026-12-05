@@ -1,0 +1,321 @@
+{
+  "@context": "https://frost.met.no/schema",
+  "@type": "ObservationResponse",
+  "apiVersion": "v0",
+  "license": "https://creativecommons.org/licenses/by/3.0/no/",
+  "createdAt": "2022-01-04T08:00:00Z",
+  "queryTime": 0.123,
+  "currentItemCount": 18,
+  "itemsPerPage": 18,
+  "offset": 0,
+  "totalItemCount": 18,
+  "currentLink": "https://frost.met.no/observations/v0.jsonld?sources=SN50540%2C%20SN18700%2C%20SN68050%2C%20SN58060%2C%20SN58070%2C%20SN38140&referencetime=2022-01-01%2F2022-01-04&elements=sum%28precipitation_amount%20P1D%29&timeoffsets=default",
+  "data": [
+    {
+      "sourceId": "SN50540:0",
+      "referenceTime": "2022-01-01T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 12.4,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN50540:0",
+      "referenceTime": "2022-01-02T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 30.1,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN50540:0",
+      "referenceTime": "2022-01-03T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 0.0,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN18700:0",
+      "referenceTime": "2022-01-01T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 1.2,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN18700:0",
+      "referenceTime": "2022-01-02T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 0.0,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN18700:0",
+      "referenceTime": "2022-01-03T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 3.5,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN68050:0",
+      "referenceTime": "2022-01-01T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 4.0,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN68050:0",
+      "referenceTime": "2022-01-02T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 2.6,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN68050:0",
+      "referenceTime": "2022-01-03T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 0.4,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN58060:0",
+      "referenceTime": "2022-01-01T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 8.8,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN58060:0",
+      "referenceTime": "2022-01-02T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 15.0,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN58060:0",
+      "referenceTime": "2022-01-03T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 6.2,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN58070:0",
+      "referenceTime": "2022-01-01T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 5.5,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN58070:0",
+      "referenceTime": "2022-01-02T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 9.1,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN58070:0",
+      "referenceTime": "2022-01-03T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 2.4,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN38140:0",
+      "referenceTime": "2022-01-01T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 0.3,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN38140:0",
+      "referenceTime": "2022-01-02T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 7.7,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "SN38140:0",
+      "referenceTime": "2022-01-03T00:00:00.000Z",
+      "observations": [
+        {
+          "elementId": "sum(precipitation_amount P1D)",
+          "value": 1.0,
+          "unit": "mm",
+          "timeOffset": "PT6H",
+          "timeResolution": "P1D",
+          "timeSeriesId": 0,
+          "performanceCategory": "C",
+          "exposureCategory": "2",
+          "qualityCode": 0
+        }
+      ]
+    }
+  ]
+}
