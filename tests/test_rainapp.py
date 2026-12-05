@@ -1,6 +1,7 @@
 from datetime import date
 from unittest import mock
 
+import pandas as pd
 import pytest
 
 import rainapp
@@ -42,3 +43,16 @@ def test_error_response_is_reported():
     with mock.patch("rainapp.requests.get", return_value=resp):
         with pytest.raises(RuntimeError, match="401"):
             rainapp.fetch_daily_precipitation("id")
+
+
+def test_cumulative_by_station():
+    df = pd.DataFrame(
+        {
+            "station": ["SN50540", "SN50540", "SN18700"],
+            "referenceTime": pd.to_datetime(["2026-01-01T06:00Z", "2026-01-02T06:00Z", "2026-01-01T06:00Z"]),
+            "value": [10.0, 5.5, 2.0],
+        }
+    )
+    cum = rainapp.cumulative_by_station(df)
+    assert cum.loc[date(2026, 1, 2), "SN50540"] == 15.5
+    assert cum.loc[date(2026, 1, 2), "SN18700"] == 2.0

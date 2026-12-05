@@ -85,6 +85,15 @@ def total_by_station(df, stations=STATIONS):
     return pd.Series({name: totals.get(sid) for sid, name in stations.items()}, name="mm")
 
 
+def cumulative_by_station(df):
+    """Running total of precipitation per station: one column per station id, one row per day."""
+    if df.empty:
+        return pd.DataFrame()
+    daily = df.assign(day=df["referenceTime"].dt.date)
+    wide = daily.pivot_table(index="day", columns="station", values="value", aggfunc="sum")
+    return wide.fillna(0).cumsum()
+
+
 def format_report(totals, until=None):
     until = until or date.today()
     lines = [f"Rain this year until {until.isoformat()}", "Place:                mm:", "-" * 26]
